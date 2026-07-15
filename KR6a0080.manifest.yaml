@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6a0080/v1
 canonical_location: https://kanripo.org/bkk/KR6a0080/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛為首迦長者說業報差別經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6a0080_000.yaml, hash: 'sha256:d8edf135a472febc082aba2a305937e2daa93397bd0452d216a1c897778747fe'}
-  - {seq: 1, filename: KR6a0080_001.yaml, hash: 'sha256:da4566752198c2985ab8fc36bb031637ca86caafddca292f78afb41412f8aff1'}
+  - {seq: 1, filename: KR6a0080_001.yaml, hash: 'sha256:dba482145e7c3be1eb2f0227a7469838a9fcd3da8b0346a0502f584f2fdddfd0'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6a0080_000.markers.yaml, hash: 'sha256:b0530931bca6c0e4fd6de434abe850bc1f198b27bb050d7be6b168b49b6891c2'}
-  - {seq: 1, role: markers, filename: assets/KR6a0080_001.markers.yaml, hash: 'sha256:6e822e21b22075200e9a0d5b047321d61f57bc725aa54554661e48a9bd29cd55'}
+  - {seq: 1, role: markers, filename: assets/KR6a0080_001.markers.yaml, hash: 'sha256:e2a6446a4c6bebd6569e9e482a8f15cfa61015b283fa91ecc99c45857b16580a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 佛為首迦長者說業報差別經
   type: juan
   level: 1
-hash: sha256:5941078b0d9c2e77ff9b9856a2b57c83527c723446c4df42de658c9184d76bef
+hash: sha256:a582fd3b9fd9553b2cfbfa0f2498074f4d41cc3ded8598fe143381f7eadff068
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
