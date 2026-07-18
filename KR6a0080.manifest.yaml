@@ -33,7 +33,7 @@ assets:
   - {seq: 0, filename: KR6a0080_000.yaml, hash: 'sha256:d8edf135a472febc082aba2a305937e2daa93397bd0452d216a1c897778747fe'}
   - {seq: 1, filename: KR6a0080_001.yaml, hash: 'sha256:dba482145e7c3be1eb2f0227a7469838a9fcd3da8b0346a0502f584f2fdddfd0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0080_000.markers.yaml, hash: 'sha256:b0530931bca6c0e4fd6de434abe850bc1f198b27bb050d7be6b168b49b6891c2'}
+  - {seq: 0, role: markers, filename: assets/KR6a0080_000.markers.yaml, hash: 'sha256:6dde1d9a3d4ef52f17ac360719d22d3908fbf9f1d3534f6de7a4fd26ae3d3f09'}
   - {seq: 1, role: markers, filename: assets/KR6a0080_001.markers.yaml, hash: 'sha256:e2a6446a4c6bebd6569e9e482a8f15cfa61015b283fa91ecc99c45857b16580a'}
 table_of_contents:
 - ref:
@@ -46,7 +46,7 @@ table_of_contents:
   label: 佛為首迦長者說業報差別經
   type: juan
   level: 1
-hash: sha256:a582fd3b9fd9553b2cfbfa0f2498074f4d41cc3ded8598fe143381f7eadff068
+hash: sha256:af44d4f4b1f8b42b5eae83c59410986d9986049ee1410a0966aedd71fbc1e2e0
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

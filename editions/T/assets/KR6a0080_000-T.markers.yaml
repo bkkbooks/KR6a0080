@@ -36,6 +36,7 @@ markers:
   - {type: punctuation, offset: 0, content: '1', id: KR6a0080_T_000-bkkpn29}
   - {type: punctuation, offset: 0, content: ']', id: KR6a0080_T_000-bkkpn30}
   - {type: line-break, offset: 0, content: '', id: KR6a0080_T_000-0891a17, ed: T, 'n': 0891a17}
+  - {type: voice, offset: 0, length: 0, name: note, id: n1}
   body: []
   back: []
-hash: sha256:4578586716840d77008a75cb3cdf07041a61545fbdd09c2c1a0524d32dae2049
+hash: sha256:c582f0e26a93bd6534840d87b326b1a251db6c2328c4f6f323296d4576a2a4f5
